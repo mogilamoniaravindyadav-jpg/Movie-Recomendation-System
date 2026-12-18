@@ -1,0 +1,611 @@
+userId,movieId,recomendation_score,title,genres
+1,16,5.0,Casino (1995),Crime|Drama
+2,110,4.0,Braveheart (1995),Action|Drama|War
+3,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+4,6,4.0,Heat (1995),Action|Crime|Thriller
+5,14,4.0,Nixon (1995),Drama
+6,73,4.0,"Misérables, Les (1995)",Drama|War
+7,6,5.0,Heat (1995),Action|Crime|Thriller
+8,161,4.0,Crimson Tide (1995),Drama|Thriller|War
+9,1222,4.5,Full Metal Jacket (1987),Drama|War
+10,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+11,21,4.0,Get Shorty (1995),Comedy|Crime|Thriller
+12,216,4.0,Billy Madison (1995),Comedy
+13,1258,4.0,"Shining, The (1980)",Horror
+14,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+15,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+16,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+17,319,4.0,Shallow Grave (1994),Comedy|Drama|Thriller
+18,151,4.0,Rob Roy (1995),Action|Drama|Romance|War
+19,89,4.0,Nick of Time (1995),Action|Thriller
+20,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+21,161,4.0,Crimson Tide (1995),Drama|Thriller|War
+22,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+23,111,4.5,Taxi Driver (1976),Crime|Drama|Thriller
+24,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+25,318,4.0,"Shawshank Redemption, The (1994)",Crime|Drama
+26,110,4.0,Braveheart (1995),Action|Drama|War
+27,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+28,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+29,6,5.0,Heat (1995),Action|Crime|Thriller
+30,2028,4.0,Saving Private Ryan (1998),Action|Drama|War
+31,86,5.0,White Squall (1996),Action|Adventure|Drama
+32,14,5.0,Nixon (1995),Drama
+33,163,4.0,Desperado (1995),Action|Romance|Western
+34,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+35,22,4.0,Copycat (1995),Crime|Drama|Horror|Mystery|Thriller
+36,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+37,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+38,25,5.0,Leaving Las Vegas (1995),Drama|Romance
+39,1240,4.0,"Terminator, The (1984)",Action|Sci-Fi|Thriller
+40,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+41,6,5.0,Heat (1995),Action|Crime|Thriller
+42,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+43,2,5.0,Jumanji (1995),Adventure|Children|Fantasy
+44,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+45,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+46,47,5.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+47,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+48,589,5.0,Terminator 2: Judgment Day (1991),Action|Sci-Fi
+49,1036,4.5,Die Hard (1988),Action|Crime|Thriller
+50,34,5.0,Babe (1995),Children|Drama
+51,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+52,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+53,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+54,153,4.0,Batman Forever (1995),Action|Adventure|Comedy|Crime
+55,6,5.0,Heat (1995),Action|Crime|Thriller
+56,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+57,29,4.0,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+58,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+59,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+60,296,4.5,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+61,110,4.0,Braveheart (1995),Action|Drama|War
+62,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+63,6,4.0,Heat (1995),Action|Crime|Thriller
+64,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+65,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+66,6,5.0,Heat (1995),Action|Crime|Thriller
+67,1198,4.5,Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),Action|Adventure
+68,21,4.0,Get Shorty (1995),Comedy|Crime|Thriller
+69,110,4.0,Braveheart (1995),Action|Drama|War
+70,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+71,141,4.0,"Birdcage, The (1996)",Comedy
+72,471,4.0,"Hudsucker Proxy, The (1994)",Comedy
+73,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+74,17,4.0,Sense and Sensibility (1995),Drama|Romance
+75,296,4.0,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+76,1193,4.5,One Flew Over the Cuckoo's Nest (1975),Drama
+77,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+78,858,4.0,"Godfather, The (1972)",Crime|Drama
+79,110,5.0,Braveheart (1995),Action|Drama|War
+80,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+81,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+82,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+83,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+84,16,5.0,Casino (1995),Crime|Drama
+85,41,4.0,Richard III (1995),Drama|War
+86,296,5.0,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+87,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+88,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+89,500,4.0,Mrs. Doubtfire (1993),Comedy|Drama
+90,62,5.0,Mr. Holland's Opus (1995),Drama
+91,141,4.0,"Birdcage, The (1996)",Comedy
+92,2428,4.0,"Faculty, The (1998)",Horror|Sci-Fi
+93,7,4.0,Sabrina (1995),Comedy|Romance
+94,349,4.0,Clear and Present Danger (1994),Action|Crime|Drama|Thriller
+95,1097,5.0,E.T. the Extra-Terrestrial (1982),Children|Drama|Sci-Fi
+96,1196,5.0,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi
+97,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+98,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+99,110,5.0,Braveheart (1995),Action|Drama|War
+100,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+101,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+102,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+103,47,4.5,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+104,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+105,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+106,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+107,225,5.0,Disclosure (1994),Drama|Thriller
+108,7,4.0,Sabrina (1995),Comedy|Romance
+109,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+110,50,4.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+111,1196,4.0,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi
+112,318,5.0,"Shawshank Redemption, The (1994)",Crime|Drama
+113,6,4.0,Heat (1995),Action|Crime|Thriller
+114,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+115,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+116,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+117,208,4.0,Waterworld (1995),Action|Adventure|Sci-Fi
+118,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+119,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+120,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+121,34,4.0,Babe (1995),Children|Drama
+122,16,4.0,Casino (1995),Crime|Drama
+123,8368,4.5,Harry Potter and the Prisoner of Azkaban (2004),Adventure|Fantasy|IMAX
+124,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+125,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+126,539,4.0,Sleepless in Seattle (1993),Comedy|Drama|Romance
+127,7,4.0,Sabrina (1995),Comedy|Romance
+128,589,5.0,Terminator 2: Judgment Day (1991),Action|Sci-Fi
+129,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+130,47,5.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+131,6,5.0,Heat (1995),Action|Crime|Thriller
+132,7,4.0,Sabrina (1995),Comedy|Romance
+133,39,4.0,Clueless (1995),Comedy|Romance
+134,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+135,25,4.0,Leaving Las Vegas (1995),Drama|Romance
+136,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+137,50,4.5,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+138,34,5.0,Babe (1995),Children|Drama
+139,110,4.0,Braveheart (1995),Action|Drama|War
+140,111,4.0,Taxi Driver (1976),Crime|Drama|Thriller
+141,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+142,110,4.0,Braveheart (1995),Action|Drama|War
+143,588,4.0,Aladdin (1992),Adventure|Animation|Children|Comedy|Musical
+144,165,4.0,Die Hard: With a Vengeance (1995),Action|Crime|Thriller
+145,110,5.0,Braveheart (1995),Action|Drama|War
+146,107,5.0,Muppet Treasure Island (1996),Adventure|Children|Comedy|Musical
+147,1233,4.5,"Boot, Das (Boat, The) (1981)",Action|Drama|War
+148,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+149,1358,5.0,Sling Blade (1996),Drama
+150,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+151,36,4.0,Dead Man Walking (1995),Crime|Drama
+152,141,4.0,"Birdcage, The (1996)",Comedy
+153,293,4.0,Léon: The Professional (a.k.a. The Professional) (Léon) (1994),Action|Crime|Drama|Thriller
+154,4308,4.0,Moulin Rouge (2001),Drama|Musical|Romance
+155,21,4.0,Get Shorty (1995),Comedy|Crime|Thriller
+156,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+157,223,5.0,Clerks (1994),Comedy
+158,1223,4.0,"Grand Day Out with Wallace and Gromit, A (1989)",Adventure|Animation|Children|Comedy|Sci-Fi
+159,317,4.0,"Santa Clause, The (1994)",Comedy|Drama|Fantasy
+160,25,4.5,Leaving Las Vegas (1995),Drama|Romance
+161,50,4.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+162,7,4.0,Sabrina (1995),Comedy|Romance
+163,1488,4.0,"Devil's Own, The (1997)",Action|Drama|Thriller
+164,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+165,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+166,110,4.5,Braveheart (1995),Action|Drama|War
+167,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+168,29,4.5,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+169,6,4.0,Heat (1995),Action|Crime|Thriller
+170,349,4.0,Clear and Present Danger (1994),Action|Crime|Drama|Thriller
+171,6,5.0,Heat (1995),Action|Crime|Thriller
+172,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+173,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+174,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+175,356,4.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+176,356,4.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+177,6,4.0,Heat (1995),Action|Crime|Thriller
+178,32,4.5,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+179,595,4.0,Beauty and the Beast (1991),Animation|Children|Fantasy|Musical|Romance|IMAX
+180,6,5.0,Heat (1995),Action|Crime|Thriller
+181,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+182,3,4.0,Grumpier Old Men (1995),Comedy|Romance
+183,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+184,1203,4.5,12 Angry Men (1957),Drama
+185,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+186,29,4.0,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+187,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+188,170,5.0,Hackers (1995),Action|Adventure|Crime|Thriller
+189,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+190,356,4.5,Forrest Gump (1994),Comedy|Drama|Romance|War
+191,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+192,161,5.0,Crimson Tide (1995),Drama|Thriller|War
+193,6,5.0,Heat (1995),Action|Crime|Thriller
+194,5,4.5,Father of the Bride Part II (1995),Comedy
+195,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+196,260,4.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+197,110,4.0,Braveheart (1995),Action|Drama|War
+198,6,4.0,Heat (1995),Action|Crime|Thriller
+199,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+200,6,4.0,Heat (1995),Action|Crime|Thriller
+201,165,4.0,Die Hard: With a Vengeance (1995),Action|Crime|Thriller
+202,45,4.0,To Die For (1995),Comedy|Drama|Thriller
+203,356,5.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+204,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+205,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+206,52,4.0,Mighty Aphrodite (1995),Comedy|Drama|Romance
+207,7325,4.0,Starsky & Hutch (2004),Action|Comedy|Crime|Thriller
+208,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+209,527,4.5,Schindler's List (1993),Drama|War
+210,2,4.5,Jumanji (1995),Adventure|Children|Fantasy
+211,10,4.5,GoldenEye (1995),Action|Adventure|Thriller
+212,110,4.0,Braveheart (1995),Action|Drama|War
+213,168,4.0,First Knight (1995),Action|Drama|Romance
+214,5,4.0,Father of the Bride Part II (1995),Comedy
+215,380,4.0,True Lies (1994),Action|Adventure|Comedy|Romance|Thriller
+216,17,4.0,Sense and Sensibility (1995),Drama|Romance
+217,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+218,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+219,11,5.0,"American President, The (1995)",Comedy|Drama|Romance
+220,110,4.5,Braveheart (1995),Action|Drama|War
+221,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+222,16,4.5,Casino (1995),Crime|Drama
+223,32,4.5,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+224,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+225,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+226,6,4.0,Heat (1995),Action|Crime|Thriller
+227,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+228,110,5.0,Braveheart (1995),Action|Drama|War
+229,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+230,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+231,110,5.0,Braveheart (1995),Action|Drama|War
+232,6,4.0,Heat (1995),Action|Crime|Thriller
+233,260,4.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+234,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+235,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+236,296,5.0,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+237,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+238,6,5.0,Heat (1995),Action|Crime|Thriller
+239,111,5.0,Taxi Driver (1976),Crime|Drama|Thriller
+240,6,5.0,Heat (1995),Action|Crime|Thriller
+241,356,4.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+242,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+243,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+244,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+245,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+246,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+247,904,5.0,Rear Window (1954),Mystery|Thriller
+248,110,5.0,Braveheart (1995),Action|Drama|War
+249,6,4.0,Heat (1995),Action|Crime|Thriller
+250,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+251,50,4.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+252,239,4.5,"Goofy Movie, A (1995)",Animation|Children|Comedy|Romance
+253,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+254,10,4.5,GoldenEye (1995),Action|Adventure|Thriller
+255,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+256,296,4.0,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+257,1035,4.0,"Sound of Music, The (1965)",Musical|Romance
+258,356,4.5,Forrest Gump (1994),Comedy|Drama|Romance|War
+259,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+260,187,4.5,Party Girl (1995),Comedy
+261,111,4.0,Taxi Driver (1976),Crime|Drama|Thriller
+262,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+263,41,4.0,Richard III (1995),Drama|War
+264,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+265,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+266,34,4.0,Babe (1995),Children|Drama
+267,858,5.0,"Godfather, The (1972)",Crime|Drama
+268,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+269,16,4.0,Casino (1995),Crime|Drama
+270,805,4.0,"Time to Kill, A (1996)",Drama|Thriller
+271,412,4.0,"Age of Innocence, The (1993)",Drama
+272,6,4.5,Heat (1995),Action|Crime|Thriller
+273,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+274,353,4.0,"Crow, The (1994)",Action|Crime|Fantasy|Thriller
+275,58,4.0,"Postman, The (Postino, Il) (1994)",Comedy|Drama|Romance
+276,608,5.0,Fargo (1996),Comedy|Crime|Drama|Thriller
+277,135,4.0,Down Periscope (1996),Comedy
+278,296,4.5,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+279,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+280,5,4.0,Father of the Bride Part II (1995),Comedy
+281,293,4.0,Léon: The Professional (a.k.a. The Professional) (Léon) (1994),Action|Crime|Drama|Thriller
+282,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+283,3,4.0,Grumpier Old Men (1995),Comedy|Romance
+284,24,4.0,Powder (1995),Drama|Sci-Fi
+285,17,4.0,Sense and Sensibility (1995),Drama|Romance
+286,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+287,141,4.0,"Birdcage, The (1996)",Comedy
+288,50,4.5,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+289,32,4.5,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+290,17,5.0,Sense and Sensibility (1995),Drama|Romance
+291,356,4.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+292,355,4.0,"Flintstones, The (1994)",Children|Comedy|Fantasy
+293,6,4.0,Heat (1995),Action|Crime|Thriller
+294,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+295,593,4.0,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller
+296,593,4.0,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller
+297,16,4.0,Casino (1995),Crime|Drama
+298,70,4.0,From Dusk Till Dawn (1996),Action|Comedy|Horror|Thriller
+299,47,5.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+300,19,4.0,Ace Ventura: When Nature Calls (1995),Comedy
+301,6,4.5,Heat (1995),Action|Crime|Thriller
+302,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+303,316,4.0,Stargate (1994),Action|Adventure|Sci-Fi
+304,26,4.0,Othello (1995),Drama
+305,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+306,16,4.5,Casino (1995),Crime|Drama
+307,6,4.0,Heat (1995),Action|Crime|Thriller
+308,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+309,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+310,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+311,235,4.0,Ed Wood (1994),Comedy|Drama
+312,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+313,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+314,73,4.0,"Misérables, Les (1995)",Drama|War
+315,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+316,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+317,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+318,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+319,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+320,50,4.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+321,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+322,25,4.5,Leaving Las Vegas (1995),Drama|Romance
+323,11,5.0,"American President, The (1995)",Comedy|Drama|Romance
+324,110,5.0,Braveheart (1995),Action|Drama|War
+325,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+326,608,4.0,Fargo (1996),Comedy|Crime|Drama|Thriller
+327,1693,4.0,Amistad (1997),Drama|Mystery
+328,593,4.0,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller
+329,6,5.0,Heat (1995),Action|Crime|Thriller
+330,6,4.0,Heat (1995),Action|Crime|Thriller
+331,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+332,6,4.0,Heat (1995),Action|Crime|Thriller
+333,1198,4.0,Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),Action|Adventure
+334,6,4.0,Heat (1995),Action|Crime|Thriller
+335,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+336,32,4.5,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+337,140,5.0,Up Close and Personal (1996),Drama|Romance
+338,608,4.0,Fargo (1996),Comedy|Crime|Drama|Thriller
+339,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+340,231,4.0,Dumb & Dumber (Dumb and Dumber) (1994),Adventure|Comedy
+341,260,4.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+342,527,5.0,Schindler's List (1993),Drama|War
+343,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+344,296,4.0,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+345,345,4.0,"Adventures of Priscilla, Queen of the Desert, The (1994)",Comedy|Drama
+346,97,4.5,"Hate (Haine, La) (1995)",Crime|Drama
+347,161,4.0,Crimson Tide (1995),Drama|Thriller|War
+348,47,5.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+349,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+350,628,5.0,Primal Fear (1996),Crime|Drama|Mystery|Thriller
+351,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+352,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+353,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+354,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+355,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+356,6,4.0,Heat (1995),Action|Crime|Thriller
+357,25,4.5,Leaving Las Vegas (1995),Drama|Romance
+358,356,5.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+359,24,4.0,Powder (1995),Drama|Sci-Fi
+360,1183,4.0,"English Patient, The (1996)",Drama|Romance|War
+361,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+362,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+363,6,5.0,Heat (1995),Action|Crime|Thriller
+364,5,4.0,Father of the Bride Part II (1995),Comedy
+365,16,4.5,Casino (1995),Crime|Drama
+366,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+367,289,5.0,Only You (1994),Comedy|Romance
+368,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+369,62,4.5,Mr. Holland's Opus (1995),Drama
+370,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+371,16,4.0,Casino (1995),Crime|Drama
+372,94,4.0,Beautiful Girls (1996),Comedy|Drama|Romance
+373,17,5.0,Sense and Sensibility (1995),Drama|Romance
+374,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+375,34,4.0,Babe (1995),Children|Drama
+376,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+377,412,4.0,"Age of Innocence, The (1993)",Drama
+378,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+379,329,4.0,Star Trek: Generations (1994),Adventure|Drama|Sci-Fi
+380,29,4.0,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+381,110,4.5,Braveheart (1995),Action|Drama|War
+382,10,5.0,GoldenEye (1995),Action|Adventure|Thriller
+383,296,5.0,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+384,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+385,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+386,86,5.0,White Squall (1996),Action|Adventure|Drama
+387,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+388,65,4.5,Bio-Dome (1996),Comedy
+389,858,5.0,"Godfather, The (1972)",Crime|Drama
+390,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+391,24,4.0,Powder (1995),Drama|Sci-Fi
+392,223,4.0,Clerks (1994),Comedy
+393,260,4.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+394,161,4.0,Crimson Tide (1995),Drama|Thriller|War
+395,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+396,6,4.0,Heat (1995),Action|Crime|Thriller
+397,111,4.5,Taxi Driver (1976),Crime|Drama|Thriller
+398,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+399,5349,5.0,Spider-Man (2002),Action|Adventure|Sci-Fi|Thriller
+400,111,4.0,Taxi Driver (1976),Crime|Drama|Thriller
+401,19,4.0,Ace Ventura: When Nature Calls (1995),Comedy
+402,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+403,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+404,300,4.0,Quiz Show (1994),Drama
+405,29,4.0,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+406,39,4.0,Clueless (1995),Comedy|Romance
+407,110,5.0,Braveheart (1995),Action|Drama|War
+408,110,4.0,Braveheart (1995),Action|Drama|War
+409,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+410,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+411,48,5.0,Pocahontas (1995),Animation|Children|Drama|Musical|Romance
+412,21,5.0,Get Shorty (1995),Comedy|Crime|Thriller
+413,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+414,861,4.0,Supercop (Police Story 3: Supercop) (Jing cha gu shi III: Chao ji jing cha) (1992),Action|Comedy|Crime|Thriller
+415,527,4.5,Schindler's List (1993),Drama|War
+416,6,4.5,Heat (1995),Action|Crime|Thriller
+417,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+418,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+419,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+420,6,4.0,Heat (1995),Action|Crime|Thriller
+421,19,4.0,Ace Ventura: When Nature Calls (1995),Comedy
+422,110,4.0,Braveheart (1995),Action|Drama|War
+423,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+424,356,4.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+425,16,4.5,Casino (1995),Crime|Drama
+426,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+427,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+428,10,4.0,GoldenEye (1995),Action|Adventure|Thriller
+429,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+430,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+431,5,4.5,Father of the Bride Part II (1995),Comedy
+432,6,4.0,Heat (1995),Action|Crime|Thriller
+433,6,5.0,Heat (1995),Action|Crime|Thriller
+434,11,5.0,"American President, The (1995)",Comedy|Drama|Romance
+435,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+436,10,5.0,GoldenEye (1995),Action|Adventure|Thriller
+437,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+438,16,4.5,Casino (1995),Crime|Drama
+439,293,5.0,Léon: The Professional (a.k.a. The Professional) (Léon) (1994),Action|Crime|Drama|Thriller
+440,25,5.0,Leaving Las Vegas (1995),Drama|Romance
+441,858,4.0,"Godfather, The (1972)",Crime|Drama
+442,29,4.5,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+443,527,5.0,Schindler's List (1993),Drama|War
+444,25,5.0,Leaving Las Vegas (1995),Drama|Romance
+445,50,4.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+446,7,4.0,Sabrina (1995),Comedy|Romance
+447,15,4.0,Cutthroat Island (1995),Action|Adventure|Romance
+448,11,5.0,"American President, The (1995)",Comedy|Drama|Romance
+449,111,5.0,Taxi Driver (1976),Crime|Drama|Thriller
+450,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+451,14,5.0,Nixon (1995),Drama
+452,6,4.0,Heat (1995),Action|Crime|Thriller
+453,6,4.0,Heat (1995),Action|Crime|Thriller
+454,29,4.0,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+455,17,4.0,Sense and Sensibility (1995),Drama|Romance
+456,6,5.0,Heat (1995),Action|Crime|Thriller
+457,356,4.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+458,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+459,1196,5.0,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi
+460,527,5.0,Schindler's List (1993),Drama|War
+461,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+462,29,4.5,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+463,318,5.0,"Shawshank Redemption, The (1994)",Crime|Drama
+464,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+465,6,4.0,Heat (1995),Action|Crime|Thriller
+466,2,4.5,Jumanji (1995),Adventure|Children|Fantasy
+467,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+468,339,4.0,While You Were Sleeping (1995),Comedy|Romance
+469,69,4.0,Friday (1995),Comedy
+470,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+471,318,5.0,"Shawshank Redemption, The (1994)",Crime|Drama
+472,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+473,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+474,3,4.0,Grumpier Old Men (1995),Comedy|Romance
+475,356,5.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+476,21,5.0,Get Shorty (1995),Comedy|Crime|Thriller
+477,6,4.0,Heat (1995),Action|Crime|Thriller
+478,253,4.0,Interview with the Vampire: The Vampire Chronicles (1994),Drama|Horror
+479,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+480,36,4.0,Dead Man Walking (1995),Crime|Drama
+481,1488,4.0,"Devil's Own, The (1997)",Action|Drama|Thriller
+482,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+483,6,4.0,Heat (1995),Action|Crime|Thriller
+484,6,4.0,Heat (1995),Action|Crime|Thriller
+485,47,5.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+486,590,5.0,Dances with Wolves (1990),Adventure|Drama|Western
+487,356,4.5,Forrest Gump (1994),Comedy|Drama|Romance|War
+488,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+489,50,4.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+490,50,4.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+491,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+492,640,5.0,Diabolique (1996),Drama|Thriller
+493,1036,5.0,Die Hard (1988),Action|Crime|Thriller
+494,296,4.0,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+495,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+496,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+497,356,4.0,Forrest Gump (1994),Comedy|Drama|Romance|War
+498,165,4.0,Die Hard: With a Vengeance (1995),Action|Crime|Thriller
+499,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+500,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+501,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+502,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+503,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+504,5,4.0,Father of the Bride Part II (1995),Comedy
+505,10,4.5,GoldenEye (1995),Action|Adventure|Thriller
+506,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+507,318,5.0,"Shawshank Redemption, The (1994)",Crime|Drama
+508,223,4.0,Clerks (1994),Comedy
+509,50,4.5,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+510,6,4.0,Heat (1995),Action|Crime|Thriller
+511,1704,4.0,Good Will Hunting (1997),Drama|Romance
+512,34,4.0,Babe (1995),Children|Drama
+513,47,4.5,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+514,50,4.5,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+515,231,4.0,Dumb & Dumber (Dumb and Dumber) (1994),Adventure|Comedy
+516,60,4.0,"Indian in the Cupboard, The (1995)",Adventure|Children|Fantasy
+517,39,4.0,Clueless (1995),Comedy|Romance
+518,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+519,16,5.0,Casino (1995),Crime|Drama
+520,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+521,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+522,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+523,2324,4.5,Life Is Beautiful (La Vita è bella) (1997),Comedy|Drama|Romance|War
+524,94,4.0,Beautiful Girls (1996),Comedy|Drama|Romance
+525,6,4.0,Heat (1995),Action|Crime|Thriller
+526,1271,4.0,Fried Green Tomatoes (1991),Comedy|Crime|Drama
+527,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+528,32,4.5,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+529,5,4.0,Father of the Bride Part II (1995),Comedy
+530,34,4.0,Babe (1995),Children|Drama
+531,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+532,260,5.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+533,296,4.0,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller
+534,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+535,223,4.0,Clerks (1994),Comedy
+536,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+537,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+538,110,4.5,Braveheart (1995),Action|Drama|War
+539,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+540,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+541,2,5.0,Jumanji (1995),Adventure|Children|Fantasy
+542,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+543,1,4.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+544,17,4.0,Sense and Sensibility (1995),Drama|Romance
+545,6,4.0,Heat (1995),Action|Crime|Thriller
+546,110,5.0,Braveheart (1995),Action|Drama|War
+547,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+548,1198,5.0,Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),Action|Adventure
+549,4993,5.0,"Lord of the Rings: The Fellowship of the Ring, The (2001)",Adventure|Fantasy
+550,4896,5.0,Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone) (2001),Adventure|Children|Fantasy
+551,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+552,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+553,88,4.0,Black Sheep (1996),Comedy
+554,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+555,34,4.0,Babe (1995),Children|Drama
+556,318,5.0,"Shawshank Redemption, The (1994)",Crime|Drama
+557,110,5.0,Braveheart (1995),Action|Drama|War
+558,16,4.0,Casino (1995),Crime|Drama
+559,3,4.0,Grumpier Old Men (1995),Comedy|Romance
+560,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+561,10,4.5,GoldenEye (1995),Action|Adventure|Thriller
+562,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
+563,3578,4.0,Gladiator (2000),Action|Adventure|Drama
+564,16,4.5,Casino (1995),Crime|Drama
+565,471,4.0,"Hudsucker Proxy, The (1994)",Comedy
+566,34,5.0,Babe (1995),Children|Drama
+567,39,4.0,Clueless (1995),Comedy|Romance
+568,318,4.0,"Shawshank Redemption, The (1994)",Crime|Drama
+569,110,5.0,Braveheart (1995),Action|Drama|War
+570,50,5.0,"Usual Suspects, The (1995)",Crime|Mystery|Thriller
+571,6,4.0,Heat (1995),Action|Crime|Thriller
+572,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+573,111,5.0,Taxi Driver (1976),Crime|Drama|Thriller
+574,165,4.0,Die Hard: With a Vengeance (1995),Action|Crime|Thriller
+575,2692,5.0,Run Lola Run (Lola rennt) (1998),Action|Crime
+576,2428,4.0,"Faculty, The (1998)",Horror|Sci-Fi
+577,16,4.0,Casino (1995),Crime|Drama
+578,39,5.0,Clueless (1995),Comedy|Romance
+579,223,4.0,Clerks (1994),Comedy
+580,11,5.0,"American President, The (1995)",Comedy|Drama|Romance
+581,593,4.0,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller
+582,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+583,1,5.0,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+584,11,5.0,"American President, The (1995)",Comedy|Drama|Romance
+585,6,5.0,Heat (1995),Action|Crime|Thriller
+586,19,4.0,Ace Ventura: When Nature Calls (1995),Comedy
+587,69,4.0,Friday (1995),Comedy
+588,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+589,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+590,21,4.0,Get Shorty (1995),Comedy|Crime|Thriller
+591,110,5.0,Braveheart (1995),Action|Drama|War
+592,32,5.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+593,1,4.5,Toy Story (1995),Adventure|Animation|Children|Comedy|Fantasy
+594,15,4.0,Cutthroat Island (1995),Action|Adventure|Romance
+595,29,5.0,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+596,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+597,29,4.0,"City of Lost Children, The (Cité des enfants perdus, La) (1995)",Adventure|Drama|Fantasy|Mystery|Sci-Fi
+598,260,4.0,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi
+599,34,5.0,Babe (1995),Children|Drama
+600,6,4.0,Heat (1995),Action|Crime|Thriller
+601,110,4.0,Braveheart (1995),Action|Drama|War
+602,17,5.0,Sense and Sensibility (1995),Drama|Romance
+603,47,4.0,Seven (a.k.a. Se7en) (1995),Mystery|Thriller
+604,11,4.0,"American President, The (1995)",Comedy|Drama|Romance
+605,48394,4.0,"Pan's Labyrinth (Laberinto del fauno, El) (2006)",Drama|Fantasy|Thriller
+606,16,4.0,Casino (1995),Crime|Drama
+607,32,4.0,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+608,6,4.0,Heat (1995),Action|Crime|Thriller
+609,153,4.0,Batman Forever (1995),Action|Adventure|Comedy|Crime
+610,2,4.0,Jumanji (1995),Adventure|Children|Fantasy
